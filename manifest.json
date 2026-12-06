@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-shop-creator-tax-nexus-reconciler",
+  "name": "TikTok-Shop-Creator-Tax-Nexus-Reconciler",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • FinOps & Tax Compliance",
+  "pitch_summary": "Automates the reconciliation of TikTok Shop affiliate commission payouts against state-level tax nexus thresholds to prevent double-taxation and clawback errors. Reduces manual tax accounting overhead by 85% while ensuring real-time margin accuracy across multi-state sales.",
+  "price_display": "R$ 299,90/mês",
+  "actions": [
+    "sync_affiliate_payout_data",
+    "calculate_state_tax_nexus_exposure",
+    "reconcile_net_margin_after_tax"
+  ],
+  "sample_payload": {
+    "merchant_id": "shop_88291044",
+    "order_id": "tt_order_992837465",
+    "affiliate_commission_rate": 0.12,
+    "shipping_subsidy_amount": 15.5,
+    "state_nexus_threshold_met": true,
+    "tax_withholding_rate": 0.085,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "shop.order.read",
+    "shop.finance.read",
+    "ads.read"
+  ],
+  "payment_url": "https://buy.stripe.com/00w14p53Xe0y6G8cEr9N11F"
+}
